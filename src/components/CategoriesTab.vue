@@ -46,7 +46,7 @@
       <cdx-lookup
         v-else
         v-model:selected="state.language"
-        v-model:input-value="menuItemsLabel"
+        :input-value="menuItemsLabel"
         :menu-items="menuItems"
         @input="matrixInput = $event"
       >
