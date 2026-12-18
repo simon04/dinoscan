@@ -23,5 +23,6 @@
     "noUnusedParameters": true,
     "noFallthroughCasesInSwitch": true
   },
+  "contentMappers": [{ "package": "@vue/content-mapper" }],
   "include": ["src/**/*.ts", "src/**/*.tsx", "src/**/*.vue"]
 }
